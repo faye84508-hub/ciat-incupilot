@@ -1,0 +1,42 @@
+# Secrets et variables d'environnement
+.env
+.env.*
+!.env.example
+
+# Bases de données locales
+*.sqlite3
+*.db
+
+# Fichiers Python temporaires
+__pycache__/
+*.py[cod]
+*.log
+
+# Fichiers système et éditeurs
+.DS_Store
+Thumbs.db
+.vscode/
+# Dépendances et fichiers générés du frontend
+frontend/node_modules/
+frontend/dist/
+
+# Tous les fichiers de configuration secrets
+.env
+.env.*
+!.env.example
+backend/.env
+frontend/.env
+
+# Bases de données locales : ne jamais publier
+*.sqlite3
+*.db
+
+# Environnements Python et fichiers temporaires
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+# Fichiers locaux inutiles
+backend/python
+backend/**/*.bak
+*.log
