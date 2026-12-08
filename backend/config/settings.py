@@ -7,7 +7,7 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 # Configuration: en production, aucune clé secrète de repli n'est autorisée.
 DEBUG = os.environ.get("DJANGO_DEBUG", "false").lower() in ("1", "true", "yes")
 SECRET_KEY = os.environ.get("DJANGO_SECRET_KEY", "").strip()
-if not SECRET_KEY:
+if not SECRET_KEY or (not DEBUG and SECRET_KEY.startswith("replace-with")):
     if DEBUG:
         SECRET_KEY = "django-insecure-local-development-key-do-not-use-in-production"
     else:
