@@ -1,37 +1,57 @@
-# INNOVIA — dossier complet amélioré (prototype)
+# INNOVIA — CIAT IncuPilot
 
-Plateforme de démonstration pour le suivi de l’incubateur d’innovation INNOVIA / CIAT.
+Prototype de plateforme de démonstration consacré au suivi d'un incubateur d'innovation INNOVIA / CIAT.
 
-## Contenu
-- `frontend/` : interface React + Vite, pages publiques À propos, Incubateur, Actualités, Contact, tableau de bord, projets et interfaces de préparation des modules Porteurs, Mentors, Activités, Rapports et Paramètres.
-- `backend/` : code Django REST Framework repris de l’archive de base.
-- `docs/` : conception, déploiement et maquettes visuelles de référence.
-- `DEMARRER_FRONTEND.bat` et `DEMARRER_BACKEND.bat` : scripts de lancement fournis avec le projet.
+## Présentation
+
+Le dépôt rassemble une interface frontend, un backend Django REST Framework et des documents de conception. Il comprend des pages publiques et des interfaces de préparation pour plusieurs modules de suivi d'incubateur.
+
+## Architecture repérée
+
+- `frontend/` : interface React + Vite
+- `backend/` : backend Django REST Framework
+- `docs/` : conception, déploiement et maquettes visuelles
+- `DEMARRER_FRONTEND.bat` : script de lancement du frontend
+- `DEMARRER_BACKEND.bat` : script de lancement du backend
+
+Les interfaces recensées couvrent notamment les porteurs, mentors, activités, rapports et paramètres.
 
 ## Démarrer le frontend
-Dans un terminal :
-```cmd
+
+Prérequis : Node.js et npm.
+
+```bash
 cd frontend
 npm install
 npm run dev
 ```
-Puis ouvrir l’adresse locale affichée par Vite, généralement `http://localhost:5173/`.
+
 Pour vérifier la compilation :
-```cmd
+
+```bash
 npm run build
 ```
 
+Vite affiche l'adresse locale à ouvrir, généralement http://localhost:5173/.
+
 ## Démarrer le backend
-Consulter `backend/README.md` et `docs/DEPLOIEMENT_PRODUCTION.md`. Vérifier les variables d’environnement avant de démarrer Django.
 
-## Important — état fonctionnel
-Cette archive constitue une base de travail améliorée, pas une certification de mise en production.
-- Les pages publiques sont structurées et les coordonnées de contact indiquées sont `contact@isepat.edu.sn`, `+221 77 445 89 07`, `Diamniadio, Pôle urbain, Cité du savoir`.
-- Le formulaire de contact affiche explicitement que l’envoi n’est pas connecté au serveur.
-- Les pages Porteurs, Mentors, Activités, Rapports et Paramètres sont des prototypes visuels. Les tableaux et indicateurs d’exemple ne proviennent pas de Django et ne doivent pas être présentés comme des données réelles.
-- L’inscription, la réinitialisation du mot de passe, les permissions métier détaillées, la génération de rapports et l’enregistrement des paramètres restent à connecter et à tester.
-- Les maquettes sous `docs/maquettes/` sont des références visuelles, pas des pages web fonctionnelles.
-- Les dépendances doivent être installées dans l’environnement local et le build doit être exécuté avant utilisation.
+Consulter `backend/README.md` et `docs/DEPLOIEMENT_PRODUCTION.md`. Configurer les variables d'environnement avant le démarrage de Django.
 
-## Protection des données existantes
-Extraire cette archive dans un nouveau dossier. Ne pas écraser le projet local existant, sa base de données, ses comptes, ses fichiers `.env` ou ses migrations. Pour intégrer une partie du frontend dans un projet existant, sauvegarder les fichiers concernés et conserver `src/api.js` local, sauf changement nécessaire et vérifié.
+## État fonctionnel et limites connues
+
+Ce dépôt est un prototype et non une certification de mise en production.
+
+- Le formulaire de contact n'est pas connecté à un service d'envoi côté serveur.
+- Les modules Porteurs, Mentors, Activités, Rapports et Paramètres comportent des interfaces prototypes.
+- Les tableaux et indicateurs d'exemple ne proviennent pas de données réelles du backend.
+- L'inscription, la réinitialisation du mot de passe, les permissions métier, la génération de rapports et l'enregistrement des paramètres restent à connecter et à tester.
+- Les maquettes de `docs/maquettes/` sont des références visuelles et non des pages fonctionnelles.
+
+## Précautions
+
+Avant toute intégration, travailler sur une copie du projet. Ne pas écraser une base de données, les migrations, les comptes, les fichiers `.env` ou les médias d'un environnement existant. Ne jamais versionner de secrets.
+
+## Auteur
+
+Thérèse Dibor Faye
